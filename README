@@ -1,0 +1,52 @@
+
+Hypothesis: 
+Let us see if there is a link between the stock prices
+of major media companies and the news that they release
+
+I hypothesize, that as the stock price of a media company decreases, they increase the intensity of the news they report on 
+
+Some things that prove this 
+
+Building the research plan:
+
+1. Correlation between stock price and Intensity factor (How many charged words are in the headlines)
+2. Out of all stories released, what was the make up during low stock prices, what was the make up during high stock prices (define a metric for low stock prices and high stock price) also include bar chart that shows the focus of the headlines during that time 
+3. Will need to create buckets based off the headlines 
+
+4. I need to build a classification model that predicts which bucket to place a headline into. 
+I will need to manually create a data set of labelled headlines and then train this on some sort of neural network or ML Algorithm.
+What buckets should I use? 
+
+Fear 
+Lull
+War
+Spend More 
+Spend Less 
+
+
+1. Lets start small with a publically established "netural" media company. That was theoretically they may play sides to earn more money and also is an effort to remove bias. 
+
+
+Execution: 
+
+1. I used Newyork times^1 which is defined as a left leaning media source. Lean Left: -2.99 to -1.00 rated by allsides.com
+
+2. Now to build a dataset of newyork times stories
+Found the data^3: 
+
+
+3. Getting stock data
+
+     New York Times (NYT)'s inital public offering was on Monday, March 17 1980. ^2
+     I used a library called yfinance to get the stock data 
+
+
+
+
+Sources: 
+
+1: Looking for media leaning https://www.allsides.com/media-bias/left-center
+
+2: When did NYT go public? https://www.financecharts.com/stocks/NYT/summary/ipo-date
+
+3: NYT Headline Data https://www.kaggle.com/datasets/johnbandy/new-york-times-headlines?resource=download
